@@ -1,0 +1,6 @@
+{
+  "name": "Nagar Five: Mohalla",
+  "description": "Open-world 3D Indian neighborhood action-adventure game with realistic vehicles, day-night cycle, monsoon weather, traffic, and mobile controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
